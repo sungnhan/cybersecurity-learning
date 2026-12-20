@@ -1,0 +1,34 @@
+# Local private scripts & scratch files
+private/
+
+# Secrets, credentials & private keys (never commit)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+
+# Large forensic images / VM disks (prevent accidental large pushes)
+*.dd
+*.raw
+*.e01
+*.E01
+*.vmem
+*.dmp
+*.vmdk
+*.vdi
+
+# Office temporary lock files
+~$*.doc
+~$*.docx
+~$*.xls
+~$*.xlsx
+~$*.ppt
+~$*.pptx
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
